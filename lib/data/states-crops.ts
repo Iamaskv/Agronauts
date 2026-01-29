@@ -1,0 +1,193 @@
+export const statesCropsData = {
+  "Andhra Pradesh": {
+    majorCrops: ["Rice", "Cotton", "Sugarcane", "Groundnut", "Maize", "Chilli", "Turmeric"],
+    climate: "Tropical",
+    soilTypes: ["Black Cotton Soil", "Red Sandy Soil", "Alluvial Soil"],
+    seasons: ["Kharif", "Rabi", "Summer"],
+  },
+  "Arunachal Pradesh": {
+    majorCrops: ["Rice", "Maize", "Wheat", "Barley", "Millet", "Pulses"],
+    climate: "Subtropical to Alpine",
+    soilTypes: ["Mountain Soil", "Forest Soil"],
+    seasons: ["Kharif", "Rabi"],
+  },
+  Assam: {
+    majorCrops: ["Rice", "Tea", "Jute", "Cotton", "Sugarcane", "Potato"],
+    climate: "Subtropical",
+    soilTypes: ["Alluvial Soil", "Red Soil"],
+    seasons: ["Kharif", "Rabi", "Summer"],
+  },
+  Bihar: {
+    majorCrops: ["Rice", "Wheat", "Maize", "Sugarcane", "Potato", "Pulses"],
+    climate: "Subtropical",
+    soilTypes: ["Alluvial Soil", "Black Soil"],
+    seasons: ["Kharif", "Rabi", "Zaid"],
+  },
+  Chhattisgarh: {
+    majorCrops: ["Rice", "Wheat", "Maize", "Sugarcane", "Soybean", "Groundnut"],
+    climate: "Tropical",
+    soilTypes: ["Red Soil", "Black Soil", "Alluvial Soil"],
+    seasons: ["Kharif", "Rabi"],
+  },
+  Goa: {
+    majorCrops: ["Rice", "Coconut", "Cashew", "Sugarcane", "Spices"],
+    climate: "Tropical",
+    soilTypes: ["Laterite Soil", "Alluvial Soil"],
+    seasons: ["Kharif", "Rabi"],
+  },
+  Gujarat: {
+    majorCrops: ["Cotton", "Groundnut", "Wheat", "Rice", "Sugarcane", "Bajra", "Jowar"],
+    climate: "Arid to Semi-arid",
+    soilTypes: ["Black Cotton Soil", "Alluvial Soil", "Desert Soil"],
+    seasons: ["Kharif", "Rabi", "Summer"],
+  },
+  Haryana: {
+    majorCrops: ["Wheat", "Rice", "Cotton", "Sugarcane", "Bajra", "Barley"],
+    climate: "Semi-arid",
+    soilTypes: ["Alluvial Soil", "Sandy Soil"],
+    seasons: ["Kharif", "Rabi"],
+  },
+  "Himachal Pradesh": {
+    majorCrops: ["Wheat", "Rice", "Maize", "Barley", "Apple", "Potato"],
+    climate: "Temperate to Alpine",
+    soilTypes: ["Mountain Soil", "Forest Soil"],
+    seasons: ["Kharif", "Rabi"],
+  },
+  Jharkhand: {
+    majorCrops: ["Rice", "Wheat", "Maize", "Pulses", "Oilseeds", "Potato"],
+    climate: "Subtropical",
+    soilTypes: ["Red Soil", "Laterite Soil", "Alluvial Soil"],
+    seasons: ["Kharif", "Rabi"],
+  },
+  Karnataka: {
+    majorCrops: ["Rice", "Sugarcane", "Cotton", "Jowar", "Bajra", "Maize", "Ragi", "Coffee"],
+    climate: "Tropical to Semi-arid",
+    soilTypes: ["Black Soil", "Red Soil", "Laterite Soil"],
+    seasons: ["Kharif", "Rabi", "Summer"],
+  },
+  Kerala: {
+    majorCrops: ["Rice", "Coconut", "Rubber", "Spices", "Tea", "Coffee", "Cashew"],
+    climate: "Tropical",
+    soilTypes: ["Laterite Soil", "Alluvial Soil", "Forest Soil"],
+    seasons: ["Kharif", "Rabi"],
+  },
+  "Madhya Pradesh": {
+    majorCrops: ["Wheat", "Rice", "Soybean", "Cotton", "Sugarcane", "Maize", "Gram"],
+    climate: "Subtropical",
+    soilTypes: ["Black Soil", "Red Soil", "Alluvial Soil"],
+    seasons: ["Kharif", "Rabi"],
+  },
+  Maharashtra: {
+    majorCrops: ["Sugarcane", "Cotton", "Rice", "Wheat", "Jowar", "Bajra", "Onion"],
+    climate: "Tropical to Semi-arid",
+    soilTypes: ["Black Cotton Soil", "Red Soil", "Laterite Soil"],
+    seasons: ["Kharif", "Rabi", "Summer"],
+  },
+  Manipur: {
+    majorCrops: ["Rice", "Maize", "Wheat", "Barley", "Pulses"],
+    climate: "Subtropical",
+    soilTypes: ["Hill Soil", "Valley Soil"],
+    seasons: ["Kharif", "Rabi"],
+  },
+  Meghalaya: {
+    majorCrops: ["Rice", "Maize", "Wheat", "Barley", "Potato", "Ginger"],
+    climate: "Subtropical",
+    soilTypes: ["Hill Soil", "Forest Soil"],
+    seasons: ["Kharif", "Rabi"],
+  },
+  Mizoram: {
+    majorCrops: ["Rice", "Maize", "Wheat", "Cotton", "Sugarcane"],
+    climate: "Subtropical",
+    soilTypes: ["Hill Soil", "Forest Soil"],
+    seasons: ["Kharif", "Rabi"],
+  },
+  Nagaland: {
+    majorCrops: ["Rice", "Maize", "Wheat", "Barley", "Millet", "Pulses"],
+    climate: "Subtropical",
+    soilTypes: ["Hill Soil", "Forest Soil"],
+    seasons: ["Kharif", "Rabi"],
+  },
+  Odisha: {
+    majorCrops: ["Rice", "Wheat", "Sugarcane", "Cotton", "Jute", "Pulses"],
+    climate: "Tropical",
+    soilTypes: ["Alluvial Soil", "Red Soil", "Laterite Soil"],
+    seasons: ["Kharif", "Rabi", "Summer"],
+  },
+  Punjab: {
+    majorCrops: ["Wheat", "Rice", "Cotton", "Sugarcane", "Maize", "Barley"],
+    climate: "Semi-arid",
+    soilTypes: ["Alluvial Soil", "Sandy Soil"],
+    seasons: ["Kharif", "Rabi"],
+  },
+  Rajasthan: {
+    majorCrops: ["Wheat", "Barley", "Bajra", "Jowar", "Maize", "Cotton", "Mustard"],
+    climate: "Arid to Semi-arid",
+    soilTypes: ["Desert Soil", "Alluvial Soil", "Red Soil"],
+    seasons: ["Kharif", "Rabi"],
+  },
+  Sikkim: {
+    majorCrops: ["Rice", "Maize", "Wheat", "Barley", "Cardamom", "Ginger"],
+    climate: "Temperate to Alpine",
+    soilTypes: ["Mountain Soil", "Forest Soil"],
+    seasons: ["Kharif", "Rabi"],
+  },
+  "Tamil Nadu": {
+    majorCrops: ["Rice", "Sugarcane", "Cotton", "Groundnut", "Maize", "Millets"],
+    climate: "Tropical",
+    soilTypes: ["Black Soil", "Red Soil", "Alluvial Soil"],
+    seasons: ["Kharif", "Rabi", "Summer"],
+  },
+  Telangana: {
+    majorCrops: ["Rice", "Cotton", "Maize", "Sugarcane", "Turmeric", "Chilli"],
+    climate: "Tropical",
+    soilTypes: ["Black Cotton Soil", "Red Soil", "Alluvial Soil"],
+    seasons: ["Kharif", "Rabi", "Summer"],
+  },
+  Tripura: {
+    majorCrops: ["Rice", "Wheat", "Maize", "Cotton", "Sugarcane", "Jute"],
+    climate: "Subtropical",
+    soilTypes: ["Hill Soil", "Alluvial Soil"],
+    seasons: ["Kharif", "Rabi"],
+  },
+  "Uttar Pradesh": {
+    majorCrops: ["Wheat", "Rice", "Sugarcane", "Potato", "Barley", "Gram", "Peas"],
+    climate: "Subtropical",
+    soilTypes: ["Alluvial Soil", "Black Soil"],
+    seasons: ["Kharif", "Rabi", "Zaid"],
+  },
+  Uttarakhand: {
+    majorCrops: ["Rice", "Wheat", "Sugarcane", "Potato", "Soybean", "Barley"],
+    climate: "Temperate to Subtropical",
+    soilTypes: ["Mountain Soil", "Alluvial Soil"],
+    seasons: ["Kharif", "Rabi"],
+  },
+  "West Bengal": {
+    majorCrops: ["Rice", "Wheat", "Jute", "Potato", "Sugarcane", "Tea"],
+    climate: "Tropical",
+    soilTypes: ["Alluvial Soil", "Red Soil", "Laterite Soil"],
+    seasons: ["Kharif", "Rabi", "Summer"],
+  },
+}
+
+export const cropRecommendations = {
+  Rice: {
+    irrigation: "Flood irrigation during vegetative stage, reduce water during maturity",
+    fertilizer: "NPK 120:60:40 kg/ha, apply urea in 3 splits",
+    pestControl: "Monitor for stem borer, leaf folder, and brown plant hopper",
+  },
+  Wheat: {
+    irrigation: "4-6 irrigations at critical stages: crown root, tillering, jointing, flowering",
+    fertilizer: "NPK 120:60:40 kg/ha, full P&K at sowing, N in 2-3 splits",
+    pestControl: "Watch for aphids, termites, and rust diseases",
+  },
+  Cotton: {
+    irrigation: "Drip irrigation preferred, critical at flowering and boll development",
+    fertilizer: "NPK 120:60:60 kg/ha, higher K requirement during boll formation",
+    pestControl: "IPM for bollworm, whitefly, and thrips management",
+  },
+  Sugarcane: {
+    irrigation: "Heavy water requirement, 1500-2500mm annually",
+    fertilizer: "NPK 280:92:140 kg/ha, apply in multiple splits",
+    pestControl: "Monitor for early shoot borer, top borer, and red rot",
+  },
+}
